@@ -1,0 +1,8 @@
+C:\Users\jacqu\OneDrive\Documents\UNIVERCIDAD UTSJ\4to cuatri\BS\4\ListasEnlasadasCircular\bin\Debug\ListasEnlasadasCircular.exe.config
+C:\Users\jacqu\OneDrive\Documents\UNIVERCIDAD UTSJ\4to cuatri\BS\4\ListasEnlasadasCircular\bin\Debug\ListasEnlasadasCircular.exe
+C:\Users\jacqu\OneDrive\Documents\UNIVERCIDAD UTSJ\4to cuatri\BS\4\ListasEnlasadasCircular\bin\Debug\ListasEnlasadasCircular.pdb
+C:\Users\jacqu\OneDrive\Documents\UNIVERCIDAD UTSJ\4to cuatri\BS\4\ListasEnlasadasCircular\obj\Debug\ListasEnlasadasCircular.csproj.AssemblyReference.cache
+C:\Users\jacqu\OneDrive\Documents\UNIVERCIDAD UTSJ\4to cuatri\BS\4\ListasEnlasadasCircular\obj\Debug\ListasEnlasadasCircular.csproj.CoreCompileInputs.cache
+C:\Users\jacqu\OneDrive\Documents\UNIVERCIDAD UTSJ\4to cuatri\BS\4\ListasEnlasadasCircular\obj\Debug\ListasEnlasadasCircular.exe
+C:\Users\jacqu\OneDrive\Documents\UNIVERCIDAD UTSJ\4to cuatri\BS\4\ListasEnlasadasCircular\obj\Debug\ListasEnlasadasCircular.pdb
+C:\Users\jacqu\OneDrive\Documents\UNIVERCIDAD UTSJ\4to cuatri\BS\4\ListasEnlasadasCircular\obj\Debug\ListasEnlasadasCircular.exe.config
